@@ -22,5 +22,3 @@
 ```bash
   pip install -r requirements.txt
 ```
-
-echo "# bot_chapter2"
